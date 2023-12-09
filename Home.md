@@ -5,6 +5,11 @@ Welcome to the aapwiki wiki!
 <blockquote>
 <p>Water Treatment Taken To The Next Level- Sustainable Development of Delhi!!</p>
 </blockquote>
+
+<a href="https://aam-aadmi-party.s3.us-west-2.amazonaws.com/WIKI/Water/WTP.mp4" target="_blank"><img src="http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg" 
+alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
+
+
 <p><strong>Water Treatment Plant On The Banks Of Yamuna</strong> <sup class="footnote-ref"><a id="fnref1" href="#fn1">[1]</a></sup></p>
     <video  controls autoplay>
         <source src="https://aam-aadmi-party.s3.us-west-2.amazonaws.com/WIKI/Water/WTP.mp4" type="video/mp4">
