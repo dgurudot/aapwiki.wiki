@@ -6,7 +6,7 @@ Welcome to the aapwiki wiki!
 <p>Water Treatment Taken To The Next Level- Sustainable Development of Delhi!!</p>
 </blockquote>
 
-<a href="https://aam-aadmi-party.s3.us-west-2.amazonaws.com/WIKI/Water/WTP.mp4" target="_blank"><img src="http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg" 
+<a href="https://aam-aadmi-party.s3.us-west-2.amazonaws.com/WIKI/Water/WTP.mp4" target="_blank"><img src="https://fastly.picsum.photos/id/273/536/354.jpg?hmac=XeIXBIGkzMHse-G_bjmKvNypzq7R4iFLS9eC_XhQu90" 
 alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 
 
